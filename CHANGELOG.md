@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.0 (pre-release)
+
+**Coming from 0.1.0, delete the old file `Project_66_mk.2_0.1.0.nobp` first.** With both versions in the plugins folder no Blueprinter mod loads at all. From now on the file is always called `Project_66_mk.2.nobp`, and an update simply replaces it.
+
+- Nine more paint schemes beside Old Greys, for both sides: Sea Blue Three-Tone, Seaplane Grey, Maritime Blue, Flying Boat Orange, Zero Green, Breakwater Haze, Boscali Navy Hex, Primeva Desert Splinter and Primeva Black.
+- The sting gun fires only when you pull the trigger. Before, it could go on firing by itself after you had put it away.
+- The laser works by itself only against missiles that fly at you. The 20 mm still fires at will.
+- The laser also takes radar missiles that have lost their lock and still fly on towards you.
+- Multiplayer: you can only join a host who has the same version and the same settings of the mod's helper plugin, and the host can switch off the laser's extra help.
+- With the sting gun out she is slower, less steady and harder to fly: 270 km/h instead of 346 in our test flights. Folded, nothing has changed.
+- Kuznia Arsenal's BB-500 bomb is no longer offered: dropped slowly at a distant target it could go off right under her.
+- Rank 2 instead of 1, price 45M instead of 28M: she was too strong for a rank 1 machine.
+- A background story, and a new description in the game.
+
 ## 0.1.0 (pre-release)
 
 First public version.
