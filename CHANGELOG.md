@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 (pre-release)
+
+- **She has a new name in the game: KY-66 mk.2 Threadwaist**, short KY-66-2. Only the name you read has changed: your loadouts, missions and skins stay hers.
+- A new description, and the full story now tells what pilots really call her.
+- In multiplayer everybody needs this version, as before.
+
 ## 0.3.0 (pre-release)
 
 - **A new cockpit round the same screens:** seat with harness and headrest, consoles with readable labels, dials, gear handle with its lamps, breakers, pedals, padded hood, cold air. The live screens and the dome of display tiles are the ones you know.
