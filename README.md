@@ -1,8 +1,8 @@
-# Project_66 mk.2
+# KY-66 mk.2 Threadwaist
 
 A single-seat attack helicopter for **Nuclear Option**: an old gunship hull, rebuilt again and again. The glass front is gone, a white sphere with three sensors looks for the pilot, and a big gun swings down from under the tail when you call for it.
 
-![Project_66 mk.2](media/hero.jpg)
+![KY-66 mk.2 Threadwaist](media/hero.jpg)
 
 <p align="center">
   <a href="https://buymeacoffee.com/napalmigel"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="60"></a><br>
@@ -13,7 +13,7 @@ A single-seat attack helicopter for **Nuclear Option**: an old gunship hull, reb
 
 ## What you get
 
-- **In the game she is called KY-66 mk.2 Threadwaist**, short KY-66-2
+- In the game: **KY-66 mk.2 Threadwaist**, short KY-66-2. Her files, folders and this address keep her project name, Project_66 mk.2
 - Rank 2, price 45M, crew of one
 - **The sting gun:** an armoured pod under the tail. Choose it as your weapon with the wheels up and more than 9 m of air below, and it swings forward under the belly. Choose something else and it folds away. Pick its calibre before the flight: 57 mm autocannon with 550 rounds, or 76 mm cannon with 80. It fires only when you pull the trigger, and it has its price: while the pod hangs out she is slower, less steady and harder to fly
 - **The ball under the chin:** a 40 kW laser that burns missiles flying at you, and a small 20 mm gun with 300 rounds that fires at any enemy in reach. Both work by themselves while "engage at will" is on, and the laser goes first. Good help, not a shield: several missiles from close range still get through
@@ -52,7 +52,7 @@ The yard sawed off the glass frames, put a compact armoured steel tub around the
 
 Her maker, the islands and the conflict are invented. So are the names on the hull; the old paint schemes are inspired by real aircraft and carry no real markings.
 
-**Her sister:** [Project_66 mk.4](https://github.com/napalmigel/project-66-mk4) has a glass cockpit, a smaller gun pod and rank 1. She is a mod of her own; you can have both installed at the same time.
+**Her sister:** [KY-66 mk.4 Sawfly](https://github.com/napalmigel/project-66-mk4) has a glass cockpit, a smaller gun pod and rank 1. She is a mod of her own; you can have both installed at the same time.
 
 ## Install
 
