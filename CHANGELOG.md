@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 (pre-release)
+
+- **The wings turn.** They pitch on their round roots, up to 15 degrees up and 5 down. Rockets and gun pods go on pointing ahead while the nose hangs down at speed, and with a target chosen the wings aim them in height as far as those degrees reach. The aiming cross follows. In multiplayer only the host has the aiming at a target, everybody else the pointing ahead. How she flies has not changed.
+- **Fixed:** frames inside the hull no longer come through the skin round the gun pod, the round caps on the front legs no longer sink into them, and the wing's rear corner no longer ends in the air beside the hull.
+- Liveries painted for 0.3.1 still fit, apart from small patches at the wing root.
+- In multiplayer everybody needs this version, as before.
+
 ## 0.3.1 (pre-release)
 
 - **She has a new name in the game: KY-66 mk.2 Threadwaist**, short KY-66-2. Only the name you read has changed: your loadouts, missions and skins stay hers.

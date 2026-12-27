@@ -17,6 +17,7 @@ A single-seat attack helicopter for **Nuclear Option**: an old gunship hull, reb
 - Rank 2, price 45M, crew of one
 - **The sting gun:** an armoured pod under the tail. Choose it as your weapon with the wheels up and more than 9 m of air below, and it swings forward under the belly. Choose something else and it folds away. Pick its calibre before the flight: 57 mm autocannon with 550 rounds, or 76 mm cannon with 80. It fires only when you pull the trigger, and it has its price: while the pod hangs out she is slower, less steady and harder to fly
 - **The ball under the chin:** a 40 kW laser that burns missiles flying at you, and a small 20 mm gun with 300 rounds that fires at any enemy in reach. Both work by themselves while "engage at will" is on, and the laser goes first. Good help, not a shield: several missiles from close range still get through
+- **Wings that turn:** they pitch on their round roots, up to 15 degrees up and 5 down, with everything that hangs on them. At speed a helicopter flies nose down, and rockets on fixed wings hit the ground far too short. Hers stay level, and with a target chosen they aim at it in height. In our test flights at about 260 to 350 km/h, twelve of sixteen of the game's own Lynchpin rockets, fired in level flight at a truck, came down within 40 m of it, the other four within 280 m; with the wings held still, 490 to 590 m
 - Her own flight model. No tail rotor: a fan hidden in the boom holds the nose. In our test flights 346 km/h level with the pod folded, 270 with it out
 - Her own closed cockpit: you look out through a dome of display tiles, over a padded panel with four live screens, dials and warning lamps. Seat with harness, consoles with readable labels, stick and throttle that follow your hands
 - Ten paint schemes: Old Greys, five after old coastal aircraft of the USA and Japan, one from her own story, three in the style of the game
@@ -76,6 +77,7 @@ Not tested yet. This is how it is meant to work:
 
 ## Known limits
 
+- In multiplayer the wings aim at a target only for the host. For everybody else they point where the helicopter flies.
 - Multiplayer has not been tested.
 - Ship hangars offer her, but nobody has started from a ship yet. The same goes for computer pilots flying her.
 - The laser reaches 12 degrees up from her nose and about 55 down. At full speed the nose is low: slow down or pull up when a missile comes from ahead.
