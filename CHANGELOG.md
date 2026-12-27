@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 (pre-release)
+
+- **A new cockpit round the same screens:** seat with harness and headrest, consoles with readable labels, dials, gear handle with its lamps, breakers, pedals, padded hood, cold air. The live screens and the dome of display tiles are the ones you know.
+- **You see more ahead:** the panel sits 11 cm lower and no longer covers so much of the view.
+- The game's own stick and throttle, as in her sister mk.4.
+- Her full background story, and that of her sister, as `LORE.md` on the project page.
+- How she flies, her weapons and her price have not changed.
+
 ## 0.2.1 (pre-release)
 
 - The small horizon dial between your legs stands upright now. It lay on its side, sky to the left.

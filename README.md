@@ -4,6 +4,11 @@ A single-seat attack helicopter for **Nuclear Option**: an old gunship hull, reb
 
 ![Project_66 mk.2](media/hero.jpg)
 
+<p align="center">
+  <a href="https://buymeacoffee.com/napalmigel"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="60"></a><br>
+  <b>Do you like flying her?</b> This mod is free and stays free, with everything in it. If you want to support it, buy me a coffee.
+</p>
+
 **Pre-release.** Made for game version 0.35.4. Multiplayer is **not tested yet**; host and players all need the mod, see [below](#multiplayer).
 
 ## What you get
@@ -12,7 +17,7 @@ A single-seat attack helicopter for **Nuclear Option**: an old gunship hull, reb
 - **The sting gun:** an armoured pod under the tail. Choose it as your weapon with the wheels up and more than 9 m of air below, and it swings forward under the belly. Choose something else and it folds away. Pick its calibre before the flight: 57 mm autocannon with 550 rounds, or 76 mm cannon with 80. It fires only when you pull the trigger, and it has its price: while the pod hangs out she is slower, less steady and harder to fly
 - **The ball under the chin:** a 40 kW laser that burns missiles flying at you, and a small 20 mm gun with 300 rounds that fires at any enemy in reach. Both work by themselves while "engage at will" is on, and the laser goes first. Good help, not a shield: several missiles from close range still get through
 - Her own flight model. No tail rotor: a fan hidden in the boom holds the nose. In our test flights 346 km/h level with the pod folded, 270 with it out
-- Her own closed cockpit. You look out through a dome of display tiles; four live screens, damage display, warning lamps
+- Her own closed cockpit: you look out through a dome of display tiles, over a padded panel with four live screens, dials and warning lamps. Seat with harness, consoles with readable labels, stick and throttle that follow your hands
 - Ten paint schemes: Old Greys, five after old coastal aircraft of the USA and Japan, one from her own story, three in the style of the game
 - Folding legs, 72 flares, a built-in radar jammer, damage and break-up in the style of the game
 
@@ -42,6 +47,8 @@ Project_66 mk.2 began in the 1990s as a narrow single-seat coastal gunship from 
 
 The yard sawed off the glass frames, put a compact armoured steel tub around the seat, and riveted a drone-profile alloy roof over the cockpit. A waterproof white three-lens optical sphere scavenged from a dockyard-inspection vehicle looks out for the pilot, who sits inside a dome of display tiles. To balance a 57 mm or 76 mm cannon on an old airframe, Tashio blanked off the jaw gun ring, spliced on a boom with a hidden yaw fan, and hung the cannon and rear wheels in a swinging tail pod. An automatic 40 kW chin laser and 20 mm gun followed in 2042. Crews called the rebuild the **Threadwaist**.
 
+**The full story** of both sisters, their yard and the conflict they flew in: [LORE.md](LORE.md).
+
 Her maker, the islands and the conflict are invented. So are the names on the hull; the old paint schemes are inspired by real aircraft and carry no real markings.
 
 **Her sister:** [Project_66 mk.4](https://github.com/napalmigel/project-66-mk4) has a glass cockpit, a smaller gun pod and rank 1. She is a mod of her own; you can have both installed at the same time.
@@ -70,6 +77,7 @@ Not tested yet. This is how it is meant to work:
 
 - Multiplayer has not been tested.
 - Ship hangars offer her, but nobody has started from a ship yet. The same goes for computer pilots flying her.
+- The laser should stay off her own nose at steep angles. That is calculated, nobody has watched it in the game yet: if you see sparks there, tell us.
 - No simpler model for the distance yet: many of them at once will cost frames.
 - The Kuznia stores fit by measurement; not every one has been fired from her.
 
