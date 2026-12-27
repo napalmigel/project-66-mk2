@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 (pre-release)
+
+- The small horizon dial between your legs stands upright now. It lay on its side, sky to the left.
+- Much less smoke from the 20 mm and the sting gun. It used to fly along with you and fog the view.
+- The laser no longer shines through her own nose at steep angles, with sparks and burn marks. It also leaves alone what is too steeply below her to hit, and stops looking for missiles once it has been shot off.
+- Multiplayer (still not tested): only the pilot's own computer chooses the laser's target. As before, everybody needs the same version.
+
 ## 0.2.0 (pre-release)
 
 **Coming from 0.1.0, delete the old file `Project_66_mk.2_0.1.0.nobp` first.** With both versions in the plugins folder no Blueprinter mod loads at all. From now on the file is always called `Project_66_mk.2.nobp`, and an update simply replaces it.
