@@ -27,6 +27,8 @@ A single-seat attack helicopter for **Nuclear Option**: an old gunship hull, reb
 
 ![The ten paint schemes](media/paints.jpg)
 
+**Paint your own livery:** the [paint kit](https://github.com/napalmigel/project-66-mk2/releases/download/v0.4.0/mk2_paint_kit.zip) is her paint sheet as a layered picture for Krita, GIMP or any program that opens PNG: every piece named, arrows to the nose, panel lines on a layer of their own, and a short how-to. Not tried by us yet: the last step, making the picture a livery in the game makers' Unity project.
+
 | Place | Choice |
 |---|---|
 | Sting gun | 57 mm x550, 76 mm x80 |
